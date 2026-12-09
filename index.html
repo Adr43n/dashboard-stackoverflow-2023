@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Revenus et technologies - Stack Overflow 2023</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Stack Overflow Developer Survey 2023</h1>
+        <p>Revenus et technologies des développeurs (Europe de l'Ouest et Amérique du Nord)</p>
+    </header>
+
+    <main>
+        <!-- Affiché pendant le téléchargement d'un fichier de données -->
+        <p id="chargement">Chargement des données en cours (environ 80 Mo)…</p>
+
+        <!-- ===== Partie 1 : revenu moyen selon le profil ===== -->
+        <h2>Revenu moyen selon le profil</h2>
+
+        <section class="carte">
+            <h3>Revenu moyen selon les années d'expérience</h3>
+            <div id="filtres-experience" class="filtres"></div>
+            <div class="zone-chart"><canvas id="chart-experience"></canvas></div>
+        </section>
+
+        <section class="carte">
+            <h3>Revenu moyen selon le niveau d'études</h3>
+            <div id="filtres-etudes" class="filtres"></div>
+            <div class="zone-chart"><canvas id="chart-etudes"></canvas></div>
+        </section>
+
+        <!-- ===== Partie 2 : revenu moyen selon les compétences techniques ===== -->
+        <h2>Revenu moyen selon les compétences techniques</h2>
+
+        <section class="carte">
+            <h3>Revenu moyen selon les plateformes cloud utilisées</h3>
+            <p class="aide">Les 10 plateformes les plus utilisées par les personnes sélectionnées.</p>
+            <div id="filtres-cloud" class="filtres"></div>
+            <div class="zone-chart"><canvas id="chart-cloud"></canvas></div>
+        </section>
+
+        <section class="carte">
+            <h3>Revenu moyen selon les frameworks web utilisés</h3>
+            <p class="aide">Les 15 frameworks les plus utilisés par les personnes sélectionnées.</p>
+            <div id="filtres-web" class="filtres"></div>
+            <div class="zone-chart"><canvas id="chart-web"></canvas></div>
+        </section>
+
+        <!-- ===== Partie 3 : technologies les plus utilisées ===== -->
+        <h2>Technologies les plus utilisées au travail</h2>
+
+        <section class="carte">
+            <h3>Systèmes d'exploitation les plus utilisés</h3>
+            <p class="aide">Nombre de professionnels qui utilisent chaque système au travail (plusieurs réponses possibles).</p>
+            <div id="filtres-os" class="filtres"></div>
+            <div class="zone-chart"><canvas id="chart-os"></canvas></div>
+        </section>
+
+        <section class="carte">
+            <h3>Outils de communication les plus utilisés</h3>
+            <p class="aide">Nombre de professionnels qui utilisent chaque outil au travail (plusieurs réponses possibles).</p>
+            <div id="filtres-communication" class="filtres"></div>
+            <div class="zone-chart"><canvas id="chart-communication"></canvas></div>
+        </section>
+    </main>
+
+    <!-- Bibliothèques : jQuery (chargement des données) et Chart.js (graphiques) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+    <!-- Nos scripts : communs.js d'abord, main.js en dernier -->
+    <script src="js/communs.js"></script>
+    <script src="js/revenus-profil.js"></script>
+    <script src="js/technos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

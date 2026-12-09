@@ -1,0 +1,76 @@
+/* Style simple : en-tête, cartes blanches pour chaque graphique, filtres alignés */
+
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    background: #f4f5f7;
+    color: #222;
+}
+
+header {
+    background: #222b38;
+    color: #fff;
+    padding: 1.5rem 2rem;
+}
+
+header h1 {
+    margin: 0 0 0.3rem;
+    font-size: 1.6rem;
+}
+
+header p {
+    margin: 0;
+    opacity: 0.8;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Message pendant le chargement des données */
+#chargement {
+    background: #fff3cd;
+    border: 1px solid #e0c060;
+    border-radius: 6px;
+    padding: 0.6rem 1rem;
+}
+
+/* Une carte = un graphique avec ses filtres */
+.carte {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1rem 1.5rem 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Petite phrase d'explication sous le titre d'un graphique */
+.aide {
+    margin: -0.5rem 0 1rem;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.filtres label {
+    font-weight: 600;
+}
+
+.filtres select {
+    padding: 0.3rem 0.5rem;
+    font-weight: normal;
+}
+
+/* Hauteur fixe pour que Chart.js remplisse la zone */
+.zone-chart {
+    position: relative;
+    height: 380px;
+}
